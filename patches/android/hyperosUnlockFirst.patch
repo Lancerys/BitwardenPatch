@@ -101,7 +101,7 @@ diff --git a/app/src/main/kotlin/com/x8bit/bitwarden/ui/vault/feature/itemlistin
  import com.x8bit.bitwarden.data.credentials.manager.OriginManager
  import com.x8bit.bitwarden.data.credentials.model.CreateCredentialRequest
  import com.x8bit.bitwarden.data.credentials.model.Fido2CredentialAssertionRequest
-@@ -123,7 +125,10 @@
+@@ -123,5 +125,8 @@
  import kotlinx.coroutines.flow.update
  import kotlinx.coroutines.launch
  import kotlinx.parcelize.Parcelize
@@ -111,8 +111,6 @@ diff --git a/app/src/main/kotlin/com/x8bit/bitwarden/ui/vault/feature/itemlistin
 +import java.nio.ByteBuffer
 +import java.util.UUID
  import java.time.Clock
- import javax.inject.Inject
- import kotlin.time.Duration.Companion.milliseconds
 @@ -269,7 +274,8 @@
                  VaultItemListingsAction.Internal.VaultDataReceive(
                      it
